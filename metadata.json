@@ -1,0 +1,6 @@
+{
+  "name": "EquiRisk - Tamil Nadu Climate Equity Decision Support System",
+  "description": "Frontend decision-support tool for district disaster management authorities and NGOs in Tamil Nadu, balancing hazard intensity with socio-economic vulnerability and El Niño scenarios.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
